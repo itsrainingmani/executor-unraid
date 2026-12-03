@@ -17,5 +17,5 @@
   <Support>https://github.com/itsrainingmani/executor-unraid/issues</Support>
   <TemplateURL>https://raw.githubusercontent.com/itsrainingmani/executor-unraid/main/templates/executor.xml</TemplateURL>
   <ReadMe>https://github.com/itsrainingmani/executor-unraid#readme</ReadMe>
-  <Icon>https://raw.githubusercontent.com/itsrainingmani/executor-unraid/main/icon.svg</Icon>
+  <Icon>https://executor.sh/favicon-192.png</Icon>
 </Container>

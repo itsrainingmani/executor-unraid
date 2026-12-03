@@ -3,9 +3,9 @@
 Community-maintained DockerMan template for [Executor](https://executor.sh/).
 Uses the upstream self-host image. No custom image, Docker socket, privileged mode, or separate database is required.
 
-Status: public draft. Not submitted to Community Applications. Runtime installation has not been tested on Unraid.
+Status: tested on Unraid (DockerMan template parsing, container health, restart persistence, loopback isolation, Tailscale Serve HTTPS, owner setup, app deployment, and OAuth MCP). Not yet submitted to Community Applications.
 
-Maintained by [itsrainingmani](https://github.com/itsrainingmani). Report template issues in [this repository](https://github.com/itsrainingmani/executor-unraid/issues). The original icon in this repository identifies the community template; it is not Executor branding.
+Maintained by [itsrainingmani](https://github.com/itsrainingmani). Report template issues in [this repository](https://github.com/itsrainingmani/executor-unraid/issues). The template references Executor's hosted icon (`https://executor.sh/favicon-192.png`).
 
 ## Install privately with Tailscale
 
@@ -50,9 +50,9 @@ Existing Desktop Local data is separate. Copy apps such as `my-skills` and recon
 
 Before submission:
 
-- Confirm the public repository URLs and icon are reachable. The repository is `itsrainingmani/executor-unraid`.
-- Test installation through DockerMan on Unraid, persistence after recreation, HTTPS login, and MCP access from another device.
-- Run the Community Applications portal's Validate and Scan after meaningful XML changes, resolve findings, then submit for moderation.
+- [x] Confirm the public repository URLs and icon (`https://executor.sh/favicon-192.png`) are reachable. The repository is `itsrainingmani/executor-unraid`.
+- [x] Test installation through DockerMan on Unraid, persistence after restart, HTTPS login, app deployment, and OAuth MCP access from another device.
+- [ ] Run the Community Applications portal's Validate and Scan, resolve any findings, then submit for moderation.
 
 Local XML parsing does not replace CA validation or an Unraid installation test.
 
