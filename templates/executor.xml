@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Container version="2">
+  <Name>Executor</Name>
+  <Repository>ghcr.io/usefulsoftwareco/executor-selfhost:2.0.0-beta.79</Repository>
+  <Registry>https://github.com/UsefulSoftwareCo/executor/pkgs/container/executor-selfhost</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Project>https://executor.sh/</Project>
+  <Overview>Self-hosted Executor connects AI agents to apps, accounts, skills, and automations through MCP. Community-maintained Unraid template using the upstream Docker image. Set the exact HTTPS origin before installation. The service is published only on host loopback; use a TLS reverse proxy such as Tailscale Serve. Restrict access to your own device until initial owner setup is complete.</Overview>
+  <Category>Productivity: Tools:Utilities</Category>
+  <Beta>true</Beta>
+  <ExtraSearchTerms>MCP agent skills automation executor.sh</ExtraSearchTerms>
+  <ExtraParams>--init --publish=127.0.0.1:4400:4400</ExtraParams>
+  <Config Name="Appdata" Target="/app/data" Default="/mnt/user/appdata/executor" Mode="rw" Description="Persistent database, app data, and encryption keys. Back up this entire directory. Prefer an SSD-backed appdata share." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/executor</Config>
+  <Config Name="External origin" Target="BETTER_AUTH_URL" Default="" Mode="" Description="Required: exact origin you will open, for example https://your-server.your-tailnet.ts.net:4443. No trailing slash or path. Configure your TLS proxy separately." Type="Variable" Display="always" Required="true" Mask="false" />
+  <Support>https://github.com/itsrainingmani/executor-unraid/issues</Support>
+  <TemplateURL>https://raw.githubusercontent.com/itsrainingmani/executor-unraid/main/templates/executor.xml</TemplateURL>
+  <ReadMe>https://github.com/itsrainingmani/executor-unraid#readme</ReadMe>
+  <Icon>https://raw.githubusercontent.com/itsrainingmani/executor-unraid/main/icon.svg</Icon>
+</Container>

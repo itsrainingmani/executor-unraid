@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Maintainer>
+  <Profile>Community-maintained Unraid template for Executor. Uses the upstream self-host image with persistent appdata and private loopback networking. This template is not an official Useful Software release.</Profile>
+  <Forum>https://github.com/itsrainingmani/executor-unraid/issues</Forum>
+  <WebPage>https://github.com/itsrainingmani/executor-unraid</WebPage>
+  <Icon>https://raw.githubusercontent.com/itsrainingmani/executor-unraid/main/icon.svg</Icon>
+</Maintainer>
